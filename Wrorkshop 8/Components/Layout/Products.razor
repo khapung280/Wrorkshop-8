@@ -1,0 +1,23 @@
+﻿@page "/products"
+@layout ProductLayout
+@using Wrorkshop_8.Components.Models
+
+<h3>Products</h3>
+
+<div class="d-flex flex-wrap gap-3">
+    @foreach (var product in products)
+    {
+        <ProductCard Product="product" />
+    }
+</div>
+
+@code {
+    List<Product> products = new()
+    {
+        new Product { Name="Laptop", Price=80000, Likes=120, ImageUrl="https://via.placeholder.com/150" },
+        new Product { Name="Phone", Price=50000, Likes=200, ImageUrl="https://via.placeholder.com/150" },
+        new Product { Name="Headphones", Price=8000, Likes=90, ImageUrl="https://via.placeholder.com/150" },
+        new Product { Name="Smart Watch", Price=15000, Likes=75, ImageUrl="https://via.placeholder.com/150" },
+        new Product { Name="Keyboard", Price=4000, Likes=60, ImageUrl="https://via.placeholder.com/150" }
+    };
+}

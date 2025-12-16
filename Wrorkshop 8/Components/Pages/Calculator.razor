@@ -1,0 +1,18 @@
+﻿@page "/calculator"
+
+<h3>Simple Calculator</h3>
+
+<input type="number" @bind="num1" placeholder="Enter first number" />
+<br /><br />
+
+<input type="number" @bind="num2" placeholder="Enter second number" />
+<br /><br />
+
+<button @onclick="Add">Add</button>
+<button @onclick="Subtract">Subtract</button>
+<button @onclick="Multiply">Multiply</button>
+<button @onclick="Divide">Divide</button>
+
+<br /><br />
+
+<h4>Result: @result</h4>
